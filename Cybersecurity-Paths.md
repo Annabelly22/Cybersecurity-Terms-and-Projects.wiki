@@ -1,4 +1,5 @@
-**Published Blog:** [
+**Published Blog:** 
+[
 ](https://www.cybertechvt.com/index.php/2024/03/24/exploring-cybersecurity-paths/)
 
 # Exploring Cybersecurity Paths

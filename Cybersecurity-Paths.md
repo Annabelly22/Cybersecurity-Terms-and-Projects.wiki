@@ -1,8 +1,4 @@
-**Published Blog:** 
-[
-](https://www.cybertechvt.com/index.php/2024/03/24/exploring-cybersecurity-paths/)
-
-# Exploring Cybersecurity Paths
+# [Exploring Cybersecurity Blogposts](https://www.cybertechvt.com/index.php/2024/03/24/exploring-cybersecurity-paths/)
 Cybersecurity is a field that is often covered in mystery. Often, people don't know the reach of cybersecurity or where it applies to. Cybersecurity is a part of a lot of our modern-day lives; from smart homes to our mobile phones. Nowadays our cars have enough computing power to be considered 'smart'. What goes into building and protecting the systems that make all these devices run smoothly and safely? Even then this covers just a minor aspect of the possibilities in Cybersecurity, although this is the most widely known application.
 
 When we think of cybersecurity, we often envision technical experts battling against hackers and securing networks. The field of cybersecurity, however, offers a wide range of non-technical career paths that are equally important in protecting and strengthening digital systems. We will be exploring both the technical and non-technical possibilities in cybersecurity, highlighting the diverse roles and skills required to contribute to a safer digital world.
